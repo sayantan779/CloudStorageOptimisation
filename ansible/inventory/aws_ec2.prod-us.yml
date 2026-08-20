@@ -1,13 +1,8 @@
----
-# One file like this per monitored account. Ansible automatically merges
-# every inventory file in this directory, so onboarding a new account is
-# just "add one more file here" -- no other change needed.
 plugin: amazon.aws.aws_ec2
 iam_role_arn: "arn:aws:iam::111111111111:role/DiskMonitoring-CrossAccountRole"
 regions:
   - us-east-1
 
-# Only instances explicitly opted in are discovered.
 filters:
   instance-state-name: running
   "tag:Monitored": "true"
