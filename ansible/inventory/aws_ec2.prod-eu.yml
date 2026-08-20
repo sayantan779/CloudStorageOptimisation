@@ -1,0 +1,16 @@
+---
+plugin: amazon.aws.aws_ec2
+iam_role_arn: "arn:aws:iam::222222222222:role/DiskMonitoring-CrossAccountRole"
+regions:
+  - eu-west-1
+
+filters:
+  instance-state-name: running
+  "tag:Monitored": "true"
+
+compose:
+  account_id: "'222222222222'"
+  account_name: "'prod-eu'"
+  ansible_connection: "'community.aws.aws_ssm'"
+  ansible_aws_ssm_region: placement.region
+  ansible_aws_ssm_bucket_name: "'disk-monitoring-ssm-transfer'"

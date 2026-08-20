@@ -1,0 +1,6 @@
+---
+disk_metric_namespace: DiskMonitoring
+disk_used_threshold_percent: 85
+hub_region: us-east-1
+sns_topic_arn: "arn:aws:sns:us-east-1:999999999999:disk-monitoring-alerts"  # from hub-dashboard-and-topic.yaml output
+excluded_fs_types: "tmpfs|devtmpfs|overlay|squashfs"
