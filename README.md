@@ -4,6 +4,11 @@ A lightweight, agentless disk-utilization monitoring solution for a
 multi-account AWS environment, built on the company's existing Ansible
 stack plus native AWS services - no third-party monitoring platform.
 
+## Architecture Diagram
+<img width="3260" height="1430" alt="image" src="https://github.com/user-attachments/assets/6a81cd1d-11d1-4403-bbb8-3ae8f7e64df6" />
+
+
+
 ## How it works
 
 1. **Discover**: Ansible's dynamic `aws_ec2` inventory plugin scans every
