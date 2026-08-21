@@ -5,7 +5,8 @@ multi-account AWS environment, built on the company's existing Ansible
 stack plus native AWS services - no third-party monitoring platform.
 
 ## Architecture Diagram
-<img width="3260" height="1430" alt="image" src="https://github.com/user-attachments/assets/6a81cd1d-11d1-4403-bbb8-3ae8f7e64df6" />
+<img width="3238" height="1246" alt="image" src="https://github.com/user-attachments/assets/136ab2a0-6d0e-4898-8a14-01c9000e63eb" />
+
 
 
 
